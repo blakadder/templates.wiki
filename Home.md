@@ -3,10 +3,9 @@ Add your user templates in the appropriate section, please [resize images](https
 **No referral links allowed!!!**
 
 ### Plugs/sockets
-|Device name|Device image|Device name|Device image|
+|Device|Device|Device|Device|
 |:---|:---:|:---|:---:|
-|[RGB Smart Plug 16A](https://www.aliexpress.com/item/ET-Smart-Plug-Wifi-Socket-With-Switch-Phone-APP-Voice-Remote-Control-Monitor-Smart-Timing-Switch/32964036349.html?spm=a2g0s.9042311.0.0.6ce44c4da0LQpv)|![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|[Panamalar NX-SM200 16A Plug](https://www.amazon.de/gp/product/B07JBRRW1M/)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|
-|[SP201 Based Dual Plugs](https://www.amazon.com/gp/product/B07L63S731)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|[UK Power monitoring plug](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07D7C74RQ/)|![TECKIN UK Plug](https://i.postimg.cc/02xRdWH3/TECKIN-419c-Rq0-U6x-L-SL1001.jpg)|
+|![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|[UK Power monitoring plug](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07D7C74RQ/)|![TECKIN UK Plug](https://i.postimg.cc/02xRdWH3/TECKIN-419c-Rq0-U6x-L-SL1001.jpg)|
 [Viflykoo 3 socket + USB Wifi power strip (Nocovy0428wifide3)](https://www.amazon.de/gp/product/B0779RF8NY)|![](https://images-na.ssl-images-amazon.com/images/I/61cW9rz82dL._SL1000_.jpg)|[Geekbes 4 socket + USB Wifi power strip (B078W23BW9)](https://www.amazon.de/gp/product/B078W23BW9)|![](https://images-na.ssl-images-amazon.com/images/I/516dkAyhUCL._SL1000_.jpg)|
 |[WAZA Smart Plug 10A](https://www.amazon.it/gp/product/B07BXTYVJ9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)|![WAZA Smart Plug](https://images-na.ssl-images-amazon.com/images/I/31g4uLv1pTL._SS40_.jpg)|
 
