@@ -3,7 +3,7 @@
 ### Plugs/sockets
 |Device|Device|Device|Device|
 |:---:|:---:|:---:|:---:|
-|[RGB Smart Plug 16A](RGB-Smart-Plug)![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|[Teckin UK Plug](Teckin-UK-Plug)![TECKIN UK Plug](https://images-na.ssl-images-amazon.com/images/I/419cRq0U6xL._SL1001_.jpg)|[Waza Smart Plug](https://www.amazon.it/gp/product/B07BXTYVJ9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)![WAZA Smart Plug](https://images-na.ssl-images-amazon.com/images/I/61WDnRuSa4L._SL1500_.jpg)|
+|[RGB Smart Plug 16A](RGB-Smart-Plug)![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|[Panamalar NX-SM200 16A Plug](https://www.amazon.de/gp/product/B07JBRRW1M/)<img src="https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg" width=200>|<img src="https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg" width=200>|[Teckin UK Plug](Teckin-UK-Plug)![TECKIN UK Plug](https://images-na.ssl-images-amazon.com/images/I/419cRq0U6xL._SL1001_.jpg)|[Waza Smart Plug](https://www.amazon.it/gp/product/B07BXTYVJ9/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)<img src="https://images-na.ssl-images-amazon.com/images/I/61WDnRuSa4L._SL1500_.jpg" width="200">|
 
 ### Power Strips
 |Device|Device|Device|Device|
