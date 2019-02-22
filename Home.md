@@ -5,7 +5,7 @@ Add your user templates in the appropriate section, please [resize images](https
 ### Plugs/sockets
 |Device|Device|Device|Device|
 |:---|:---:|:---|:---:|
-|![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|![TECKIN UK Plug](https://i.postimg.cc/02xRdWH3/TECKIN-419c-Rq0-U6x-L-SL1001.jpg)|
+|![RGB Smart Plug](https://i.postimg.cc/YStMTTFq/rgbsmartplug.jpg)|![Panamalar NX-SM200](https://i.postimg.cc/ZK4TkrgG/nxsm200.jpg)|![SP-201 Based Dual Plugs](https://i.postimg.cc/fLQgjcVT/61-B2-O12-LOOL-SL1500.jpg)|![TECKIN UK Plug](https://images-na.ssl-images-amazon.com/images/I/51vh4eBVzjL._SL1000_.jpg)|
 |![](https://images-na.ssl-images-amazon.com/images/I/61cW9rz82dL._SL1000_.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/516dkAyhUCL._SL1000_.jpg)|![WAZA Smart Plug](https://images-na.ssl-images-amazon.com/images/I/31g4uLv1pTL._SS40_.jpg)|
 
 ### Switches/Dimmers
